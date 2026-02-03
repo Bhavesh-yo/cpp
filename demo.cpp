@@ -1,144 +1,132 @@
 #include<iostream>
 using namespace std;
+
 int main(){
+// int a=4;
+// int b=6;
+// cout<< "a&b" <<" : "<<(a&b)<<endl;
+// cout<< "a|b"<<" : "<<(a|b)<<endl;
+// cout<< "~a"<<" : "<<(~a)<<endl;
+// cout<< "a^b"<<" : "<<(a^b)<<endl;
+
+
+// left and right shift
+
+
+// cout<<(17<<1)<<endl;
+// cout<<(19<<2)<<endl;
+// cout<<(17>>1)<<endl;
+// cout<<(19>>2)<<endl;
+
+
+// Increment and dDEcrement operator
+
+
+// int i =7;
+// cout<<(i++)<<endl;
+// #i=7 ,i=8
+// cout<<(++i)<<endl;
+// #i=9
+// cout<<(i--)<<endl;
+// #i=9 ,i=8
+// cout<<(--i)<<endl;
+// #i=7 
+
 // int n;
+// cout<<"Enter your number:"<<endl;
 // cin>>n;
-// cout<<"Value of n is:"<<n<<endl;
-// int a;
-// cin>>a;
-// if (a>0)
-//     cout<<"A is positive"<<endl;
-//     else;
-//     cout<<"A is negative"<<endl;
-// int a,b;
-// cout<<"Enter the value of a :"<<endl;
-// cin>>a;
-// cout<<"Enter the value of b :"<<endl;
-// cin>>b;
-// if (a>b){
-// cout<<"A is greater"<<endl;
-// }
-// else{
-// cout<<"B is greater"<<endl;
+
+// cout<<"printing from 1to n"<<endl;
+// for(int i =1; i<=n; i++){
+//     cout<<i<<endl;
 // }
 
-    // int a;
 
-    // cout << "Enter a number: ";
-    // cin >> a;
-
-    // if (a > 0) {
-    //     cout << "positive" << endl;
-    // }
-    // else if (a < 0) {
-    //     cout << "negative" << endl;
-    // }
-    // else {
-    //     cout << "zero" << endl;
-    // }
-
-    // return 0;
-    // int a=24;
-    // if(a>20){
-    //     cout<<"k"<<endl;
-
-    // }
-    // else if (a==20){
-    //     cout<<"haal"<<endl;
-
-    // }
-    // else{
-    //     cout<<"hai"<<endl;
-    // }
-    // char ch;
-    // cout<<"ENTER YOUR CHARACTER:"<<endl;
-    // cin>>ch;
-    // if(ch >= 'a'&& ch<='z'){
-    //     cout<<"It is Lower Case"<<endl;
-    
-    // }
-    // else if (ch>='A'&& ch<='Z'){
-    //     cout<<"It is Upper Case"<<endl;
-
-    // }
-    // else{
-    //     cout<<"It is numeric"<<endl;
-    // }
-
-//     int n;
-
-//     cin>>n;
-//     int i=1;
-//     while(i<=n){
-//         cout<<i<<""<<endl;
-//         i=i+1;
-//     }
-   
-
-//sum of digit of number
+// #how to use break
 
 
 // int n;
+// cout<<"enter a number:"<<endl;
 // cin>>n;
-// int sum=0;
+// cout<<"printinng number 1 to n"<<endl;
 // int i=1;
-// while(i<=n){
-//     sum=sum+i;
-//     i=i+1;
-// }
+// for ( ; ; ){
+//     if(i<=n){
+//         cout<<i<<endl;
 
-
-//sum of even digit in no.
-
-
-// cout<<"your sum is :"<<sum<<endl;
-// int n;
-// cin>>n;
-// int sum=0;
-// int i=2;
-// while(i<=n){
-//     sum=sum+i;
-//     i+=2;
-// }
-
-
-// convert celsius to fahrenheit
-
-// cout<<"Here is your sum:"<<sum<<endl;
-//  float celsius;
-//  float fahrenheit;
-//  cout<<"Enter your temperature in celsius:"<<endl;
-//  cin>>celsius;
-//  fahrenheit=(celsius*9/5)+32;
-//  cout<< "celsius:"<<celsius<<" "<<"fahrenheit:"<<fahrenheit<<endl;
-
-
-// for Prime
-
-// int n;
-// cin>>n;
-// int i=2;
-// while(i<n){
-//     if(n%i==0){
-//         cout<<"Not Prime for"<<i<<endl;
 //     }
 //     else{
-//         cout<<"prime for"<<i<<endl;
+//         break;
+
 //     }
-//         i+=1;
+//     i++;
 // }
-int n;
-cin>>n;
-int i=1;
-while (i<=n){
-int j=1;
-while(j<=n){
-    cout<<j;
-    j=j+1;
-    cout<<endl;
-    i=i+1;
-}
 
-}
+// for (int a=0,b=1,c=3; a>=0 && b>=1 && c>=3; a--,b--,c--){
+//     cout<<a<<" "<<b<<" "<<c<<endl;
+// }
 
+
+// int n;
+// cout<<"Enter your number:"<<endl;
+// cin>>n;
+// int sum=0;
+// for (int i=1; i<=n; i++){
+// sum+=i;
+// }
+// cout<<sum<<endl;
+
+
+// #fibonacci number
+
+// int n;
+// cout<<"Enter your number:"<<endl;
+// cin>>n;
+// int a=0;
+// int b=1;
+
+// cout<<a<<" "<<b<<endl;
+
+// for(int i=1;i<=n;i++){
+//     int nxtno =a+b;
+// cout<<nxtno<<" "<<endl;
+
+// a=b;
+// b=nxtno;
+// }
+
+
+// #prime no.or not(break use )
+
+
+// int n;
+// cout<<"Enter a number:"<<endl;
+// cin>>n;
+// bool isPrime = 1 ;
+// for(int i = 2; i<n; i++) {           
+//     if(n%i == 0) {                 
+//         isPrime = 0;
+//         break;
+//     }
+// }
+
+// if(isPrime == 0) {
+//     cout<<" Not a Prime Number"<<endl;
+// }
+// else
+// {
+//     cout<<"is a Prime Number "<<endl;
+// }
+
+
+
+// #continue
+
+
+// for(int i=0; i<10; i++){
+//     cout<<"hi"<<endl;
+//     cout<<"hello"<<endl;
+//     continue;
+//     cout<<"reply toh krdo"<<endl;
+// }
 }
