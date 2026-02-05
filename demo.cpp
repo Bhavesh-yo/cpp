@@ -1,132 +1,44 @@
-#include<iostream>
+#include<iostream>;
+#include<math.h>
 using namespace std;
-
 int main(){
-// int a=4;
-// int b=6;
-// cout<< "a&b" <<" : "<<(a&b)<<endl;
-// cout<< "a|b"<<" : "<<(a|b)<<endl;
-// cout<< "~a"<<" : "<<(~a)<<endl;
-// cout<< "a^b"<<" : "<<(a^b)<<endl;
-
-
-// left and right shift
-
-
-// cout<<(17<<1)<<endl;
-// cout<<(19<<2)<<endl;
-// cout<<(17>>1)<<endl;
-// cout<<(19>>2)<<endl;
-
-
-// Increment and dDEcrement operator
-
-
-// int i =7;
-// cout<<(i++)<<endl;
-// #i=7 ,i=8
-// cout<<(++i)<<endl;
-// #i=9
-// cout<<(i--)<<endl;
-// #i=9 ,i=8
-// cout<<(--i)<<endl;
-// #i=7 
-
 // int n;
-// cout<<"Enter your number:"<<endl;
-// cin>>n;
+// cin >> n;
 
-// cout<<"printing from 1to n"<<endl;
-// for(int i =1; i<=n; i++){
-//     cout<<i<<endl;
-// }
+// int ans = 0;
+// int i = 0;
 
-
-// #how to use break
-
-
-// int n;
-// cout<<"enter a number:"<<endl;
-// cin>>n;
-// cout<<"printinng number 1 to n"<<endl;
-// int i=1;
-// for ( ; ; ){
-//     if(i<=n){
-//         cout<<i<<endl;
-
-//     }
-//     else{
-//         break;
-
-//     }
+// while(n != 0) {
+//     int bit = n & 1;
+//     ans = (bit * pow(10, i)) + ans;
+//     n = n >> 1;
 //     i++;
 // }
 
-// for (int a=0,b=1,c=3; a>=0 && b>=1 && c>=3; a--,b--,c--){
-//     cout<<a<<" "<<b<<" "<<c<<endl;
-// }
-
-
-// int n;
-// cout<<"Enter your number:"<<endl;
-// cin>>n;
-// int sum=0;
-// for (int i=1; i<=n; i++){
-// sum+=i;
-// }
-// cout<<sum<<endl;
-
-
-// #fibonacci number
-
-// int n;
-// cout<<"Enter your number:"<<endl;
-// cin>>n;
-// int a=0;
-// int b=1;
-
-// cout<<a<<" "<<b<<endl;
-
-// for(int i=1;i<=n;i++){
-//     int nxtno =a+b;
-// cout<<nxtno<<" "<<endl;
-
-// a=b;
-// b=nxtno;
-// }
-
-
-// #prime no.or not(break use )
-
-
-// int n;
-// cout<<"Enter a number:"<<endl;
-// cin>>n;
-// bool isPrime = 1 ;
-// for(int i = 2; i<n; i++) {           
-//     if(n%i == 0) {                 
-//         isPrime = 0;
-//         break;
-//     }
-// }
-
-// if(isPrime == 0) {
-//     cout<<" Not a Prime Number"<<endl;
-// }
-// else
-// {
-//     cout<<"is a Prime Number "<<endl;
-// }
+// cout << "Answer is " << ans << endl;
 
 
 
-// #continue
 
+    int n;
+    cin >> n;
 
-// for(int i=0; i<10; i++){
-//     cout<<"hi"<<endl;
-//     cout<<"hello"<<endl;
-//     continue;
-//     cout<<"reply toh krdo"<<endl;
-// }
+    int ans = 0;
+    int i = 0;
+
+    while (n != 0) {
+        int digit = n % 10;           // get last digit (0 or 1)
+
+        if (digit == 1) {
+            ans = ans + pow(2, i);    // 2^i when digit is 1
+            // or better: ans = ans + (1 << i);
+        }
+
+        n = n / 10;                   // remove last digit
+        i++;                          
+    }
+
+    cout << "Answer is " << ans << endl;
+
+    return 0;
 }
